@@ -2,6 +2,10 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "libqe"]
+	path = libqe
+	url = https://github.com/epistemic-analytics/libqe
+	subdir = R
 [submodule "ncodeR"]
 	path = ncodeR
 	url = https://gitlab.com/epistemic-analytics/qe-packages/ncoder
